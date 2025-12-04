@@ -1,0 +1,28 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Assessment test for K&Co",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1andonlyamit/K-Co.-Cloud-Spend-Viewer.git"
+  },
+  "author": "Amit Suthar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/1andonlyamit/K-Co.-Cloud-Spend-Viewer/issues"
+  },
+  "homepage": "https://github.com/1andonlyamit/K-Co.-Cloud-Spend-Viewer#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
